@@ -131,5 +131,5 @@ echo "Output will be saved to $fileName"
 pwd
 
 # Run on performance cores
-./node-master benchmark/compare.js $CPUSET --analyze --old ./node-master --new ./node-pr $FILTER $RUNS -- $CATEGORY
+./node-master benchmark/compare.js $CPUSET --analyze --csv $fileName --old ./node-master --new ./node-pr $FILTER $RUNS -- $CATEGORY
 mv $fileName $startDir
